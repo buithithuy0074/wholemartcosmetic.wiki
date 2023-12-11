@@ -1,0 +1,4 @@
+Người đến gần bạn và nhắc về quá khứ thường chỉ vì lợi ích cá nhân
+
+Trong hành trình cuộc sống, chúng ta sẽ gặp gỡ nhiều người, nhưng đa phần chúng ta sẽ gradually quên và không tiếp tục duy trì mối quan hệ. Bởi vì thời gian và năng lượng có hạn, không thể chấp nhận mọi người xung quanh vào cuộc sống của mình. Tuy nhiên, có những người mà nếu bạn không chú ý đến họ, họ sẽ tự mình tiếp cận bạn, nói về quá khứ, nhắc nhở về những cuộc gặp gỡ và những buổi nhậu, và cuối cùng, mối quan hệ chuyển thành kỷ niệm xa xôi. Lần thứ nhất thì mới lạ, lần thứ hai thì quen thuộc. Nếu duy trì như vậy, có nguy cơ dễ dàng trở thành đối tượng lợi dụng.
+[http://wholemartcosmetic.com/neu-3-loai-nguoi-nhiet-tinh-nay-bong-dung-xuat-hien-rat-co-the-tai-hoa-sap-ap-den/](http://wholemartcosmetic.com/neu-3-loai-nguoi-nhiet-tinh-nay-bong-dung-xuat-hien-rat-co-the-tai-hoa-sap-ap-den/)
