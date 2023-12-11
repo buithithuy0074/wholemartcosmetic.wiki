@@ -1,0 +1,3 @@
+Đừng tiết lộ tài sản của bạn một cách dễ dàng
+Khi đã ngoài 50 thì bạn đừng nên khoe mình có bao nhiêu tài sản trước mặt người khác. Bởi sự giàu có hiện nay được xem như là hiện tượng của địa vị xã hội, là tiêu chí để đánh giá một người có thành công hay không. Thế nên nếu một người ở tuổi 50 mà đứng ở trước người trẻ cứ liên tục khoe về thành công của bản thân sẽ khiến người khác cực kỳ đố kỵ.
+[http://wholemartcosmetic.com/nguoi-tren-50-tuoi-khong-de-lo-3-thu-nay-ra-ngoai-thi-ca-doi-song-it-phien-phuc/](http://wholemartcosmetic.com/nguoi-tren-50-tuoi-khong-de-lo-3-thu-nay-ra-ngoai-thi-ca-doi-song-it-phien-phuc/)
