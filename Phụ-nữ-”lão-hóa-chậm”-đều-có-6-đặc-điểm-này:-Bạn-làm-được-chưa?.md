@@ -1,0 +1,4 @@
+Thứ nhất, phụ nữ lão hóa chậm thường có xu hướng lạc quan, vui vẻ
+Chung sống với người vui vẻ thì chúng ta sẽ vui vẻ hơn, sống với người có tâm trạng không tốt thì lâu ngày cúng ta sẽ trở nên cực kỳ tồi tệ. Người ta gọi đó là gần mực thì đen, gần đèn rhif rạng. Cảm xúc có tính lây lan là như thế.
+Một người phụ nữ lạc quan, vui vẻ sẽ khiến cho mọi người cảm thấy đặc biệt dễ gần, trẻ trung và sôi nổi. Ngược lại thì phụ nữ có tâm trạng không tốt thì dù còn trẻ cũng sẽ khiến chúng ta cảm thấy già cỗi.
+[http://wholemartcosmetic.com/phu-nu-lao-hoa-cham-deu-co-6-dac-diem-nay-ban-lam-duoc-chua/](http://wholemartcosmetic.com/phu-nu-lao-hoa-cham-deu-co-6-dac-diem-nay-ban-lam-duoc-chua/)
