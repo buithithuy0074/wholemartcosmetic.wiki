@@ -1,0 +1,3 @@
+Cha mẹ có phẩm hạnh tốt
+Trên thế giới, có một ngạn ngữ cho rằng người duy nhất có khả năng thể hiện phẩm hạnh tốt và đối xử tốt với bạn chính là cha mẹ. Nếu bạn được sống trong môi trường tròn đầy và có cha mẹ với đạo đức cao, đó thật sự là một phúc lành, và bạn cần biết quý trọng và chăm sóc cho họ. Điều này cũng có nghĩa là bạn đang được ưu ái.
+[http://wholemartcosmetic.com/tren-doi-chi-co-3-nguoi-nay-la-thuong-ta-that-long/](http://wholemartcosmetic.com/tren-doi-chi-co-3-nguoi-nay-la-thuong-ta-that-long/)
