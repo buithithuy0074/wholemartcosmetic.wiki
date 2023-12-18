@@ -1,0 +1,3 @@
+Nhân duyên tiền định cũng chính là từ luân hồi chuyển kiếp mà thành. Có không ít trường hợp từ thực tế mà con người kể lại vanh vách những chuyện xảy ra ở kiếp trước khiến cho các nhà khoa học chẳng thể nào đưa ra được lời giải thích.
+Bởi thế nên người xưa mới có câu: Cái duyên cái số nó vồ lấy nhau. Là vợ chồng hẳn đã có duyên từ kiếp trước.
+[http://wholemartcosmetic.com/dau-hieu-cho-thay-day-la-cap-doi-co-nhan-duyen-tu-nhieu-kiep-truoc-vo-chong-ban-co-khong/](http://wholemartcosmetic.com/dau-hieu-cho-thay-day-la-cap-doi-co-nhan-duyen-tu-nhieu-kiep-truoc-vo-chong-ban-co-khong/)
